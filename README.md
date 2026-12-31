@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm TN027</h1>
 <h3 align="center">AI Builder | App & Game Developer | Cybersecurity Enthusiast | UI/UX & Digital Creator</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tn027&label=Profile%20views&color=0e75b6&style=flat" alt="tn027" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tn027" alt="tn027" /></a> </p>
 
 - 🔭 I’m currently working on [SMART WORLD, KaiPoChe & AI Shield Total Security](https://github.com/TN027/AI-SHIELD-TOTAL-SECURITY)
 
