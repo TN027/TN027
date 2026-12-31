@@ -98,10 +98,6 @@ Explore all my public repositories:
 | Digital Creativity | Design, images & videos |
 | Web Development | Modern digital experiences |
 
-**[View My GitHub Achievements](https://github.com/TN027?tab=achievements)**
-
-**[View My GitHub Activity](https://github.com/TN027)**
-
 ---
 
 ## 🤝 Let's Collaborate
@@ -140,4 +136,4 @@ IMAGINE • INNOVATE • CREATE • INSPIRE
 🇮🇳 Made in India • Built for the World
 </p>
 
-<h3 align="center">© 2026 TN027 | SMART WORLD</h3>
+<h3 align="center">© 2027 TN027 | SMART WORLD</h3>
